@@ -2,7 +2,9 @@
     "name": "LutImporter",
     "rootNamespace": "NANDEEE_753.Editor.LutImporter",
     "references": [],
-    "includePlatforms": [],
+    "includePlatforms": [
+        "Editor"
+    ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": false,
